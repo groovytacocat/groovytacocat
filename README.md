@@ -1,8 +1,6 @@
 <img src="banner.svg" alt="groovytacocat" width="100%">
 <sub>Rule 110, seeded with the bits of my username. <a href="make_banner.py">Source</a></sub>
 
-# groovytacocat
-
 I'm interested in operating systems, low-level programming, and embedded systems. I also have a soft spot for programming language theory, especially compilers and automata. Outside of that, it's mostly security challenges and the occasional puzzle that eats an entire evening.
 
 ### Research
